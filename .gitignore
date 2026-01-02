@@ -1,0 +1,13 @@
+bin/
+lib/
+*.class
+*.db
+*.csv
+*.log
+.classpath
+.project
+.settings/
+.vscode/
+*.jar
+reporte_*.csv
+tienda.db
